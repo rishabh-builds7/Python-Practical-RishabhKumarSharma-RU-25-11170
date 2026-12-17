@@ -1,0 +1,11 @@
+=== Log Analysis Report ===
+Total Lines: 20
+Total Words: 128
+Total Characters: 1030
+INFO: 12, WARNING: 4, ERROR: 4
+Top 5 Words:
+  2026-03-01: 20
+  info: 12
+  warning: 4
+  error: 4
+  database: 3
